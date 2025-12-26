@@ -1,0 +1,10 @@
+export const API_ENDPOINT_URL_DEBUG = 'http://localhost:8085';
+export const API_ENDPOINT_URL_PROD = 'http://192.168.1.54:8085';
+
+const API_KEY = import.meta.env.VITE_API_KEY as string;
+
+if (!API_KEY) {
+  throw new Error('VITE_API_KEY environment variable is not set');
+}
+
+export { API_KEY };

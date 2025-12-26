@@ -1,0 +1,120 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: linear-gradient(90deg, #01200d 0%, #013318 50%, #01200d 100%);
+  border-bottom: 1px solid rgba(2, 119, 47, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 0.5rem 2rem;
+}
+
+.nav {
+  max-width: 1600px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3rem;
+  height: 60px;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo {
+  height: 2.25rem;
+  width: 2.25rem;
+  will-change: transform;
+  transition: filter 0.3s ease;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 8px rgba(2, 119, 47, 0.6));
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .logo {
+    animation: logo-spin infinite 25s linear;
+  }
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+  justify-content: flex-start;
+  margin-left: 2rem;
+}
+
+.navLink {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.5rem 1.25rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  letter-spacing: 0.02em;
+}
+
+.navLink:hover {
+  color: white;
+  background-color: rgba(2, 119, 47, 0.2);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-shrink: 0;
+}
+
+.userInfo {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  padding-right: 0.25rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.15);
+  padding-right: 1.25rem;
+}
+
+.logoutButton {
+  background: rgba(2, 119, 47, 0.8);
+  color: white;
+  border: 1px solid rgba(2, 119, 47, 0.4);
+  padding: 0.5rem 1.25rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 0.02em;
+}
+
+.logoutButton:hover {
+  background: rgba(2, 119, 47, 1);
+  border-color: rgba(2, 119, 47, 0.6);
+  box-shadow: 0 2px 8px rgba(2, 119, 47, 0.3);
+}
+
+.logoutButton:active {
+  transform: scale(0.98);
+}
+
+.appName {
+  color: white;
+}
